@@ -1,6 +1,8 @@
 # voice-samples
 
-A container image that carries custom voice samples. The image is built `FROM scratch`, so it holds nothing but the WAV files in `voices/`, copied to `/voices` inside the image.
+A container image that carries custom voice samples. The image is built `FROM scratch`, so it holds nothing but the WAV files in `voices/`, copied to the root of the image (`/yachiyo.wav` and so on).
+
+The image is meant to be mounted as an [OCI image volume](https://kubernetes.io/docs/tasks/configure-pod-container/image-volumes/) in Kubernetes. It has no shell and no default command, so it is not meant to be run on its own.
 
 ## Layout
 
