@@ -24,13 +24,3 @@ Change the input file, the timestamps, and the output name to match what you wan
 ```sh
 docker build -t voice-samples .
 ```
-
-## Using the image
-
-There is no shell and no default command in a `FROM scratch` image, so `docker run` will not do anything useful. Create a container and copy the files out instead:
-
-```sh
-docker create --name voices voice-samples
-docker cp voices:/voices ./out
-docker rm voices
-```

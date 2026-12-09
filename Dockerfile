@@ -1,2 +1,2 @@
 FROM scratch
-COPY voices/ /voices/
+COPY voices/ /
